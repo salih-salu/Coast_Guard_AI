@@ -1,0 +1,203 @@
+/* ========== Chatbot Floating Action Button & Box ========== */
+.chat-fab {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, #2dd4bf, #0284c7);
+  color: #ffffff;
+  font-size: 26px;
+  cursor: pointer;
+  z-index: 45;
+  box-shadow: 0 8px 26px rgba(45, 212, 191, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.2s;
+}
+
+.chat-fab:hover {
+  transform: translateY(-3px) scale(1.06);
+  box-shadow: 0 12px 32px rgba(45, 212, 191, 0.6);
+}
+
+.chat-box {
+  position: fixed;
+  bottom: 90px;
+  right: 24px;
+  width: 440px;
+  max-width: calc(100vw - 32px);
+  height: 600px;
+  max-height: calc(100vh - 110px);
+  background: var(--card-solid, #0b1a2d);
+  border: 1px solid rgba(147, 197, 253, 0.25);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 50;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75), 0 0 1px 1px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px);
+  animation: chatSlideUp 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes chatSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.chat-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: linear-gradient(100deg, #0369a1, #0284c7);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15.5px;
+  letter-spacing: 0.2px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.chat-head button {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: #ffffff;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+
+.chat-head button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.chat-msgs {
+  flex: 1;
+  overflow-y: auto;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(7, 14, 27, 0.75);
+}
+
+.msg {
+  max-width: 86%;
+  padding: 11px 15px;
+  border-radius: 16px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.msg.bot {
+  background: rgba(23, 44, 76, 0.85);
+  color: #f0f9ff;
+  align-self: flex-start;
+  border: 1px solid rgba(125, 211, 252, 0.2);
+  border-bottom-left-radius: 4px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.msg.user {
+  background: linear-gradient(135deg, #2dd4bf, #38bdf8);
+  color: #04243a;
+  font-weight: 500;
+  align-self: flex-end;
+  border-bottom-right-radius: 4px;
+  box-shadow: 0 4px 14px rgba(45, 212, 191, 0.3);
+}
+
+.chat-form {
+  display: flex;
+  gap: 10px;
+  padding: 12px 14px;
+  border-top: 1px solid rgba(147, 197, 253, 0.2);
+  background: rgba(11, 26, 45, 0.95);
+}
+
+.chat-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  background: rgba(7, 14, 27, 0.85);
+  border: 1px solid rgba(147, 197, 253, 0.25);
+  border-radius: 12px;
+  color: #f8fafc;
+  outline: none;
+  font-family: inherit;
+  font-size: 14.5px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.chat-form input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+.chat-form input::placeholder {
+  color: #8da1b9;
+}
+
+.chat-form button {
+  padding: 0 20px;
+  background: linear-gradient(135deg, #2dd4bf, #38bdf8);
+  color: #04243a;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+.chat-form button:hover:not(:disabled) {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.chat-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.chat-msgs::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-msgs::-webkit-scrollbar-thumb {
+  background: #2563eb55;
+  border-radius: 10px;
+}
+
+.chat-msgs::-webkit-scrollbar-thumb:hover {
+  background: #38bdf888;
+}
+
+@media (max-width: 480px) {
+  .chat-box {
+    width: 100vw;
+    right: 0;
+    bottom: 0;
+    border-radius: 20px 20px 0 0;
+    height: 82vh;
+    max-height: 85vh;
+  }
+}

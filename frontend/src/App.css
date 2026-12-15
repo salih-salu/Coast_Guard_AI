@@ -1,0 +1,14 @@
+/* App-level utilities – keep minimal; main styling lives in /styles */
+#root {
+  min-height: 100vh;
+}
+
+.message {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 0.82rem;
+}

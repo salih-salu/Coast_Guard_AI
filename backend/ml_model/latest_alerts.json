@@ -1,0 +1,196 @@
+{
+  "generated_at": "2026-12-14 15:07:23.797918",
+  "alerts": [
+    {
+      "probability": 0.001,
+      "raised_by_swell_rule": false,
+      "data": {
+        "location": "Ponnani",
+        "risk_level": "LOW",
+        "alert_colour": "Green",
+        "top_factors": [],
+        "conditions": {
+          "rain in last hour": "0.0 mm",
+          "wind speed": "23.3 km/h",
+          "wind gusts": "32.4 km/h",
+          "wave height": "0.5 m",
+          "swell height": "0.4 m",
+          "swell period": "10.2 s",
+          "rain in last 24 hours": "0.0 mm"
+        }
+      },
+      "english": "LOW coast risk (Green alert) at Ponnani. rain in last hour 0.0 mm, wind speed 23.3 km/h, wind gusts 32.4 km/h, wave height 0.5 m, swell height 0.4 m, swell period 10.2 s, rain in last 24 hours 0.0 mm. No special action needed. Normal coast and fishing activities permitted.",
+      "malayalam": "പൊന്നാനി: കുറഞ്ഞ തീരദേശ അപകടസാധ്യത (പച്ച അലർട്ട്). തിരമാല 0.5 മീ, കാറ്റ് 23.3 കി.മീ/മണിക്കൂർ. പ്രത്യേക മുൻകരുതൽ ആവശ്യമില്ല. സാധാരണ പ്രവർത്തനങ്ങൾ തുടരാം.",
+      "location": "Ponnani",
+      "lat": 10.75,
+      "lon": 75.8,
+      "hour": "2026-12-14 15:00:00"
+    },
+    {
+      "probability": 0.003,
+      "raised_by_swell_rule": false,
+      "data": {
+        "location": "Thiruvananthapuram",
+        "risk_level": "LOW",
+        "alert_colour": "Green",
+        "top_factors": [],
+        "conditions": {
+          "rain in last hour": "0.3 mm",
+          "wind speed": "13.4 km/h",
+          "wind gusts": "31.3 km/h",
+          "wave height": "1.2 m",
+          "swell height": "1.1 m",
+          "swell period": "9.8 s",
+          "rain in last 24 hours": "1.4 mm"
+        }
+      },
+      "english": "LOW coast risk (Green alert) at Thiruvananthapuram. rain in last hour 0.3 mm, wind speed 13.4 km/h, wind gusts 31.3 km/h, wave height 1.2 m, swell height 1.1 m, swell period 9.8 s, rain in last 24 hours 1.4 mm. No special action needed. Normal coast and fishing activities permitted.",
+      "malayalam": "തിരുവനന്തപുരം: കുറഞ്ഞ തീരദേശ അപകടസാധ്യത (പച്ച അലർട്ട്). തിരമാല 1.2 മീ, കാറ്റ് 13.4 കി.മീ/മണിക്കൂർ. പ്രത്യേക മുൻകരുതൽ ആവശ്യമില്ല. സാധാരണ പ്രവർത്തനങ്ങൾ തുടരാം.",
+      "location": "Thiruvananthapuram",
+      "lat": 8.45,
+      "lon": 76.85,
+      "hour": "2026-12-14 15:00:00"
+    },
+    {
+      "probability": 0.02,
+      "raised_by_swell_rule": false,
+      "data": {
+        "location": "Alappuzha",
+        "risk_level": "LOW",
+        "alert_colour": "Green",
+        "top_factors": [],
+        "conditions": {
+          "wave height": "1.2 m",
+          "wind speed": "16.0 km/h"
+        }
+      },
+      "english": "LOW coastal risk (Green alert) at Alappuzha. Normal conditions.",
+      "malayalam": "Alappuzha: കുറഞ്ഞ തീരദേശ അപകടസാധ്യത (പച്ച അലർട്ട്). സാധാരണ പ്രവർത്തനങ്ങൾ തുടരാം."
+    },
+    {
+      "probability": 0.001,
+      "raised_by_swell_rule": false,
+      "data": {
+        "location": "Kannur",
+        "risk_level": "LOW",
+        "alert_colour": "Green",
+        "top_factors": [],
+        "conditions": {
+          "rain in last hour": "0.0 mm",
+          "wind speed": "24.8 km/h",
+          "wind gusts": "32.8 km/h",
+          "wave height": "0.5 m",
+          "swell height": "0.3 m",
+          "swell period": "9.9 s",
+          "rain in last 24 hours": "0.0 mm"
+        }
+      },
+      "english": "LOW coast risk (Green alert) at Kannur. rain in last hour 0.0 mm, wind speed 24.8 km/h, wind gusts 32.8 km/h, wave height 0.5 m, swell height 0.3 m, swell period 9.9 s, rain in last 24 hours 0.0 mm. No special action needed. Normal coast and fishing activities permitted.",
+      "malayalam": "കണ്ണൂർ: കുറഞ്ഞ തീരദേശ അപകടസാധ്യത (പച്ച അലർട്ട്). തിരമാല 0.5 മീ, കാറ്റ് 24.8 കി.മീ/മണിക്കൂർ. പ്രത്യേക മുൻകരുതൽ ആവശ്യമില്ല. സാധാരണ പ്രവർത്തനങ്ങൾ തുടരാം.",
+      "location": "Kannur",
+      "lat": 11.87,
+      "lon": 75.25,
+      "hour": "2026-12-14 15:00:00"
+    },
+    {
+      "probability": 0.001,
+      "raised_by_swell_rule": false,
+      "data": {
+        "location": "Kozhikode",
+        "risk_level": "LOW",
+        "alert_colour": "Green",
+        "top_factors": [],
+        "conditions": {
+          "rain in last hour": "0.0 mm",
+          "wind speed": "20.5 km/h",
+          "wind gusts": "26.6 km/h",
+          "wave height": "0.3 m",
+          "swell height": "0.2 m",
+          "swell period": "10.3 s",
+          "rain in last 24 hours": "0.0 mm"
+        }
+      },
+      "english": "LOW coast risk (Green alert) at Kozhikode. rain in last hour 0.0 mm, wind speed 20.5 km/h, wind gusts 26.6 km/h, wave height 0.3 m, swell height 0.2 m, swell period 10.3 s, rain in last 24 hours 0.0 mm. No special action needed. Normal coast and fishing activities permitted.",
+      "malayalam": "കോഴിക്കോട്: കുറഞ്ഞ തീരദേശ അപകടസാധ്യത (പച്ച അലർട്ട്). തിരമാല 0.3 മീ, കാറ്റ് 20.5 കി.മീ/മണിക്കൂർ. പ്രത്യേക മുൻകരുതൽ ആവശ്യമില്ല. സാധാരണ പ്രവർത്തനങ്ങൾ തുടരാം.",
+      "location": "Kozhikode",
+      "lat": 11.25,
+      "lon": 75.65,
+      "hour": "2026-12-14 15:00:00"
+    },
+    {
+      "probability": 0.001,
+      "raised_by_swell_rule": false,
+      "data": {
+        "location": "Kollam",
+        "risk_level": "LOW",
+        "alert_colour": "Green",
+        "top_factors": [],
+        "conditions": {
+          "rain in last hour": "0.0 mm",
+          "wind speed": "17.8 km/h",
+          "wind gusts": "24.8 km/h",
+          "wave height": "1.1 m",
+          "swell height": "1.1 m",
+          "swell period": "9.4 s",
+          "rain in last 24 hours": "0.0 mm"
+        }
+      },
+      "english": "LOW coast risk (Green alert) at Kollam. rain in last hour 0.0 mm, wind speed 17.8 km/h, wind gusts 24.8 km/h, wave height 1.1 m, swell height 1.1 m, swell period 9.4 s, rain in last 24 hours 0.0 mm. No special action needed. Normal coast and fishing activities permitted.",
+      "malayalam": "കൊല്ലം: കുറഞ്ഞ തീരദേശ അപകടസാധ്യത (പച്ച അലർട്ട്). തിരമാല 1.1 മീ, കാറ്റ് 17.8 കി.മീ/മണിക്കൂർ. പ്രത്യേക മുൻകരുതൽ ആവശ്യമില്ല. സാധാരണ പ്രവർത്തനങ്ങൾ തുടരാം.",
+      "location": "Kollam",
+      "lat": 8.85,
+      "lon": 76.48,
+      "hour": "2026-12-14 15:00:00"
+    },
+    {
+      "probability": 0.001,
+      "raised_by_swell_rule": false,
+      "data": {
+        "location": "Kochi",
+        "risk_level": "LOW",
+        "alert_colour": "Green",
+        "top_factors": [],
+        "conditions": {
+          "rain in last hour": "0.0 mm",
+          "wind speed": "13.2 km/h",
+          "wind gusts": "34.9 km/h",
+          "wave height": "0.8 m",
+          "swell height": "0.8 m",
+          "swell period": "10.2 s",
+          "rain in last 24 hours": "0.3 mm"
+        }
+      },
+      "english": "LOW coast risk (Green alert) at Kochi. rain in last hour 0.0 mm, wind speed 13.2 km/h, wind gusts 34.9 km/h, wave height 0.8 m, swell height 0.8 m, swell period 10.2 s, rain in last 24 hours 0.3 mm. No special action needed. Normal coast and fishing activities permitted.",
+      "malayalam": "കൊച്ചി: കുറഞ്ഞ തീരദേശ അപകടസാധ്യത (പച്ച അലർട്ട്). തിരമാല 0.8 മീ, കാറ്റ് 13.2 കി.മീ/മണിക്കൂർ. പ്രത്യേക മുൻകരുതൽ ആവശ്യമില്ല. സാധാരണ പ്രവർത്തനങ്ങൾ തുടരാം.",
+      "location": "Kochi",
+      "lat": 9.96,
+      "lon": 76.21,
+      "hour": "2026-12-14 15:00:00"
+    },
+    {
+      "probability": 0.001,
+      "raised_by_swell_rule": false,
+      "data": {
+        "location": "Kasaragod",
+        "risk_level": "LOW",
+        "alert_colour": "Green",
+        "top_factors": [],
+        "conditions": {
+          "rain in last hour": "0.0 mm",
+          "wind speed": "25.2 km/h",
+          "wind gusts": "32.8 km/h",
+          "wave height": "0.7 m",
+          "swell height": "0.5 m",
+          "swell period": "8.9 s",
+          "rain in last 24 hours": "0.0 mm"
+        }
+      },
+      "english": "LOW coast risk (Green alert) at Kasaragod. rain in last hour 0.0 mm, wind speed 25.2 km/h, wind gusts 32.8 km/h, wave height 0.7 m, swell height 0.5 m, swell period 8.9 s, rain in last 24 hours 0.0 mm. No special action needed. Normal coast and fishing activities permitted.",
+      "malayalam": "കാസർഗോഡ്: കുറഞ്ഞ തീരദേശ അപകടസാധ്യത (പച്ച അലർട്ട്). തിരമാല 0.7 മീ, കാറ്റ് 25.2 കി.മീ/മണിക്കൂർ. പ്രത്യേക മുൻകരുതൽ ആവശ്യമില്ല. സാധാരണ പ്രവർത്തനങ്ങൾ തുടരാം.",
+      "location": "Kasaragod",
+      "lat": 12.5,
+      "lon": 74.85,
+      "hour": "2026-12-14 15:00:00"
+    }
+  ]
+}

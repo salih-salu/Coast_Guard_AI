@@ -1,0 +1,209 @@
+/* =====================================================================
+   COASTAL GUARD - Global Page Layout & Uniform Glass Theme
+   Applies Lagoon & Sand premium styling uniformly across:
+   • Home Page
+   • Citizen Dashboard (UserPage)
+   • Volunteer Desk (VolunteerPage)
+   • State Admin Command Center (AdminPage)
+   ===================================================================== */
+
+/* 1. Uniform Glass Cards for internal portals */
+.user-page-container,
+.volunteer-page-container,
+.admin-page-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px 20px 80px;
+  position: relative;
+  color: var(--text);
+}
+
+.user-page-container h1,
+.user-page-container h2,
+.volunteer-page-container h1,
+.volunteer-page-container h2,
+.admin-page-container h1,
+.admin-page-container h2 {
+  font-family: var(--font-display);
+  color: var(--text);
+}
+
+/* Glass Card Overrides across all sections */
+.user-page-container > div,
+.user-page-container > section,
+.volunteer-page-container > div,
+.volunteer-page-container > section,
+.admin-page-container > div,
+.admin-page-container > section {
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Top Action Header Bar */
+.portal-header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 28px;
+  padding: 16px 22px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.portal-header-bar .title-group h1,
+.portal-header-bar .title-group h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(20px, 2.6vw, 26px);
+  margin: 0;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.portal-header-bar .title-group span.highlight {
+  color: var(--accent);
+  font-style: italic;
+}
+
+/* Slide-out Drawer Uniform Design */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 47, 73, 0.35);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 1000;
+  display: flex;
+}
+
+.drawer-panel {
+  width: min(340px, 88vw);
+  height: 100%;
+  background: rgba(242, 251, 255, 0.96);
+  color: var(--text);
+  border-right: 1px solid var(--line-strong);
+  padding: 28px 22px;
+  box-shadow: 12px 0 40px rgba(8, 100, 140, 0.18);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: auto;
+  animation: drawerSlideIn 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Data Tables in Admin / Volunteer Lists */
+.glass-table-wrapper {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  box-shadow: var(--shadow);
+  margin-bottom: 28px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-table-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+.glass-table-wrapper th {
+  padding: 14px 12px;
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 12.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--line);
+}
+
+.glass-table-wrapper td {
+  padding: 14px 12px;
+  border-bottom: 1px solid var(--line);
+  color: var(--text);
+}
+
+.glass-table-wrapper tr:hover td {
+  background: rgba(14, 165, 233, 0.08);
+}
+
+/* Duty Badges */
+.badge-on-duty {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  background: var(--safe-bg, rgba(16, 185, 129, 0.14));
+  color: var(--safe, #059669);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.badge-off-duty {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  background: var(--high-bg, rgba(239, 68, 68, 0.14));
+  color: var(--high, #dc2626);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+/* Metric KPI Cards in Admin */
+.kpi-metric-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 22px 24px;
+  border-radius: var(--radius);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.kpi-metric-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-hover);
+}
+
+.kpi-metric-card h2 {
+  font-size: 38px;
+  font-weight: 800;
+  font-family: var(--font-display);
+  margin-top: 6px;
+  line-height: 1;
+}
+
+/* SOS Distress Beacon Cards */
+.distress-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px 22px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: all 0.2s ease;
+}
+
+.distress-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-hover);
+}

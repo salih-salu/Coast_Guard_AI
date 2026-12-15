@@ -1,0 +1,262 @@
+/* =====================================================================
+   COAST GUARD AI – Premium Ocean Theme
+   Aligned with Dribbble dive-school reference:
+   deep navy lagoon · sand-gold CTAs · elegant serif titles · soft glass
+   Import last so these overrides win.
+   ===================================================================== */
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 70% 0%, rgba(15, 118, 110, 0.12), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 10% 80%, rgba(56, 189, 248, 0.06), transparent 50%);
+  color: var(--text);
+}
+
+body::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* Typography hierarchy */
+.section-title,
+.hero h1,
+.modal h3,
+.footer-brand {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.hero h1 {
+  text-shadow: 0 6px 28px rgba(0, 10, 14, 0.7);
+}
+
+.section-title {
+  text-shadow: 0 2px 12px rgba(0, 10, 14, 0.5);
+}
+
+/* Card polish */
+.glass,
+.card,
+.stat-card,
+.tip,
+.contact,
+.weather-card,
+.alert-card,
+.poster-card {
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.glass:hover,
+.tip:hover,
+.contact:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Stats */
+.stat .num {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--gold-sand);
+}
+
+/* Contacts */
+.contact .icon {
+  background: var(--accent-light);
+  color: var(--accent);
+}
+
+.contact-details b {
+  color: var(--gold-sand);
+}
+
+.contact-district {
+  color: var(--accent-aqua);
+  font-size: 0.75rem;
+  display: block;
+  margin-top: 2px;
+}
+
+/* Risk badges */
+.risk.high {
+  color: #fecaca;
+  border-color: rgba(239, 68, 68, 0.45);
+  background: var(--high-bg);
+}
+
+.risk.medium {
+  color: #fed7aa;
+  border-color: rgba(249, 115, 22, 0.45);
+  background: var(--medium-bg);
+}
+
+.risk.low {
+  color: #fef08a;
+  border-color: rgba(234, 179, 8, 0.45);
+  background: var(--low-bg);
+}
+
+.risk.safe,
+.risk.normal {
+  color: #a7f3d0;
+  border-color: rgba(52, 211, 153, 0.45);
+  background: var(--safe-bg);
+}
+
+/* Chatbot & map accents */
+.chat-fab,
+.kerala-map-fab {
+  background: linear-gradient(135deg, #5eead4, #0f766e);
+  box-shadow: 0 8px 24px rgba(15, 118, 110, 0.45);
+}
+
+.chat-head,
+.map-modal-header {
+  background: linear-gradient(100deg, #06302c, #0f5f58);
+  border-bottom: 1px solid rgba(94, 234, 212, 0.3);
+}
+
+.chat-msgs {
+  background: rgba(3, 26, 24, 0.55);
+}
+
+.msg.bot {
+  background: rgba(15, 95, 88, 0.4);
+  color: var(--text);
+}
+
+.msg.user,
+.chat-form button {
+  background: var(--accent);
+  color: #1a1208;
+}
+
+.chat-form button:hover {
+  background: var(--gold-sand);
+}
+
+.chat-form input,
+.modal input,
+.modal select,
+.modal textarea {
+  background: rgba(3, 26, 24, 0.65);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+}
+
+.modal input:focus,
+.modal select:focus,
+.modal textarea:focus,
+.chat-form input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(232, 192, 122, 0.18);
+  outline: none;
+}
+
+.kerala-clean-map-modal,
+.district-info-panel,
+.selected-zone-bar,
+.map-legend-bar,
+.coastal-label {
+  background: rgba(4, 38, 34, 0.94);
+  border-color: rgba(94, 234, 212, 0.28);
+}
+
+.real-map-canvas {
+  background: #06302c;
+}
+
+.map-type-toggle button.active {
+  background: var(--accent);
+  color: #1a1208;
+}
+
+.telem-box {
+  background: rgba(15, 118, 110, 0.28);
+  border-color: rgba(94, 234, 212, 0.2);
+}
+
+.telem-box b,
+.zone-stats strong,
+.zone-tag,
+.map-live-tag,
+.advisory-box small {
+  color: var(--accent-aqua);
+}
+
+.advisory-box {
+  background: rgba(94, 234, 212, 0.1);
+  border-left: 3px solid var(--accent);
+}
+
+/* Footer */
+.site-footer {
+  margin-top: 40px;
+  padding: 48px 0 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(2, 14, 20, 0.72);
+  backdrop-filter: blur(12px);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 32px;
+  margin-bottom: 28px;
+}
+
+.footer-brand {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.footer-brand span {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.site-footer h4 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted-soft);
+  margin-bottom: 12px;
+}
+
+.site-footer a {
+  display: block;
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-bottom: 8px;
+  transition: color 0.15s;
+}
+
+.site-footer a:hover {
+  color: var(--accent-aqua);
+}
+
+.footer-note {
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--muted-soft);
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 0.88rem;
+}
+
+@media (max-width: 720px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

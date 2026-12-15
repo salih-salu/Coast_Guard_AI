@@ -1,0 +1,13 @@
+/* ========== Coastal Guard AI - Main Stylesheet Index ========== */
+@import "./styles/variables.css";
+@import "./styles/navbar.css";
+@import "./styles/buttons.css";
+@import "./styles/hero.css";
+@import "./styles/dashboard.css";
+@import "./styles/modal.css";
+@import "./styles/chatbot.css";
+@import "./styles/map.css";
+@import "./styles/responsive.css";
+@import "./styles/Home.css";
+@import "./styles/portals.css";
+@import "./styles/Theme.css";
