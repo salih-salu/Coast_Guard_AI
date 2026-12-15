@@ -87,7 +87,11 @@ def change_user_role(user_id: int, body: UserRoleUpdate, request: Request):
             """UPDATE users
                SET role = %s
                WHERE user_id = %s
+<<<<<<< HEAD
                RETURNING user_id, full_name AS name, email, role, is_active""",
+=======
+               RETURNING user_id, name, email, role, is_active""",
+>>>>>>> origin/Salih
             (body.role, user_id),
         ).fetchone()
 
@@ -113,7 +117,11 @@ def change_user_active_status(
             """UPDATE users
                SET is_active = %s
                WHERE user_id = %s
+<<<<<<< HEAD
                RETURNING user_id, full_name AS name, email, role, is_active""",
+=======
+               RETURNING user_id, name, email, role, is_active""",
+>>>>>>> origin/Salih
             (body.is_active, user_id),
         ).fetchone()
 

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 from typing import Optional
 import httpx
 from fastapi import APIRouter, HTTPException, Query
@@ -5,6 +6,13 @@ from fastapi import APIRouter, HTTPException, Query
 from ..database import fetch_all, fetch_one
 from ..services import weather_service
 from ..services import risk_prediction_service
+=======
+import httpx
+from fastapi import APIRouter, HTTPException
+
+from ..database import fetch_all, fetch_one
+from ..services import weather_service
+>>>>>>> origin/Salih
 
 router = APIRouter(prefix="/weather", tags=["Weather"])
 
@@ -34,6 +42,7 @@ def current_weather(location_id: int):
     }
 
 
+<<<<<<< HEAD
 @router.get("/risk-prediction")
 def live_risk_prediction(
     lat: Optional[float] = Query(None, description="Latitude"),
@@ -63,6 +72,8 @@ def all_coastal_risk_alerts(force: bool = False):
     return {"alerts": alerts}
 
 
+=======
+>>>>>>> origin/Salih
 @router.get("/history")
 def weather_history(location_id: int):
     location = fetch_one(

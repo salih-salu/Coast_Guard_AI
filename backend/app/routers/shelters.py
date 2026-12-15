@@ -1,6 +1,10 @@
 from fastapi import APIRouter, HTTPException, Query, Request, status
 
+<<<<<<< HEAD
 from ..database import fetch_all, fetch_one, pool
+=======
+from ..database import fetch_one, pool
+>>>>>>> origin/Salih
 from ..schemas import ShelterCreate, ShelterOccupancyUpdate, ShelterUpdate
 
 router = APIRouter(prefix="/shelters", tags=["Shelters"])
@@ -30,6 +34,7 @@ def get_location(place: str):
     return location["location_id"]
 
 
+<<<<<<< HEAD
 @router.get("")
 def list_shelters():
     return fetch_all(
@@ -42,6 +47,8 @@ def list_shelters():
     )
 
 
+=======
+>>>>>>> origin/Salih
 @router.get("/nearest")
 def get_nearest_shelter(
     lat: float = Query(ge=-90, le=90),

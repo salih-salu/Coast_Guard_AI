@@ -50,7 +50,11 @@ function App() {
   }, []);
 
   const handleLogout = async () => {
+<<<<<<< HEAD
     if (currentUser && ["volunteer", "lifeguard", "coastal_guard", "coast_guard", "guide"].includes((currentUser.role || "").toLowerCase())) {
+=======
+    if (currentUser && ["volunteer", "lifeguard", "coastal_guard", "guide"].includes((currentUser.role || "").toLowerCase())) {
+>>>>>>> origin/Salih
       try {
         await setUserDutyStatus(currentUser.email || currentUser.id, false);
       } catch (e) {
@@ -73,6 +77,7 @@ function App() {
 
   return (
     <>
+<<<<<<< HEAD
       {/* Live-data status is shown only when the service is unavailable. */}
       {dbStatus === "offline" && (
         <div className={`status-banner ${dbStatus}`} role="status">
@@ -80,6 +85,24 @@ function App() {
         </div>
       )}
 
+=======
+      {/* Top Banner showing live backend connection status */}
+      <div
+        style={{
+          background: dbStatus === "online" ? "#065f46" : "#991b1b",
+          color: "#ffffff",
+          fontSize: "12px",
+          padding: "4px 16px",
+          textAlign: "center",
+          fontWeight: 600,
+          letterSpacing: "0.5px",
+        }}
+      >
+        {dbStatus === "online"
+          ? "🟢 System Live · Connected to Supabase Cloud"
+          : "🔴 Backend Offline · Start FastAPI on port 8000"}
+      </div>
+>>>>>>> origin/Salih
 
       <Navbar
         currentUser={currentUser}
@@ -90,12 +113,16 @@ function App() {
       />
 
       <Routes>
+<<<<<<< HEAD
         <Route path="/" element={<Home
           onSOS={() => setSosOpen(true)}
           onLogin={() => setAuthMode("login")}
           onRegister={() => setAuthMode("register")}
           currentUser={currentUser}
         />} />
+=======
+        <Route path="/" element={<Home onSOS={() => setSosOpen(true)} />} />
+>>>>>>> origin/Salih
         <Route
           path="/user"
           element={<UserPage onLogout={handleLogout} onSOS={() => setSosOpen(true)} />}
@@ -117,6 +144,10 @@ function App() {
         onLoginSuccess={handleLoginSuccess}
       />
       <EmergencyModal open={sosOpen} onClose={() => setSosOpen(false)} />
+<<<<<<< HEAD
+=======
+      <KeralaMap />
+>>>>>>> origin/Salih
       <Chatbot />
     </>
   );

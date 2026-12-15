@@ -1,6 +1,7 @@
 import axios from "axios";
 
 // FastAPI backend (port 8000)
+<<<<<<< HEAD
 // Uses dynamic host: automatically detects whatever IP/hostname you use in browser
 // (e.g. localhost, 192.168.x.x, Wi-Fi IP, or custom domain) and points to port 8000.
 const hostname = typeof window !== "undefined" ? window.location.hostname : "localhost";
@@ -23,12 +24,26 @@ api.interceptors.request.use((config) => {
     // ignore invalid localStorage
   }
   return config;
+=======
+// Uses dynamic host: if on localhost/127.0.0.1, connects to localhost:8000,
+// otherwise uses your current Wi-Fi LAN IP (192.168.1.8) for phone access.
+const hostname = typeof window !== "undefined" ? window.location.hostname : "localhost";
+const isLocal = hostname === "localhost" || hostname === "127.0.0.1";
+const baseURL = isLocal ? "http://localhost:8000" : `http://${hostname}:8000`;
+
+const api = axios.create({
+  baseURL,
+  timeout: 8000,
+>>>>>>> origin/Salih
 });
 
 export const getHealthCheck = () => api.get("/health");
 export const getAlerts = () => api.get("/alerts");
 export const createAlert = (data) => api.post("/alerts", data);
+<<<<<<< HEAD
 export const deactivateAlert = (alertId) => api.patch(`/alerts/${alertId}/deactivate`);
+=======
+>>>>>>> origin/Salih
 export const getContacts = (district = "") =>
   api.get(district ? `/contacts?district=${district}` : "/contacts");
 export const sendSOS = (data) => api.post("/sos", data);
@@ -45,6 +60,7 @@ export const registerUser = (data) => api.post("/users/register", data);
 export const loginUser = (data) => api.post("/users/login", data);
 export const setUserDutyStatus = (emailOrId, onDuty) =>
   api.post("/users/status/duty", { email: emailOrId, on_duty: onDuty });
+<<<<<<< HEAD
 export const updateUserRole = (userId, role) =>
   api.patch(`/users/${userId}/role`, { role });
 export const updateUserActive = (userId, isActive) =>
@@ -76,3 +92,8 @@ export const getAllCoastalRiskAlerts = (force = false) =>
 export default api;
 
 export const sendChatMessage = (message) => api.post("/chat", { message });
+=======
+export const getLocations = () => api.get("/locations");
+
+export default api;
+>>>>>>> origin/Salih

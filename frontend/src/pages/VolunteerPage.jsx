@@ -25,7 +25,11 @@ function VolunteerPage({ onLogout, onSOS }) {
         setGuard(parsed);
         // Automatically mark active / on duty on login/load
         if (parsed.email || parsed.id) {
+<<<<<<< HEAD
           setUserDutyStatus(parsed.email || parsed.id, true).catch(() => { });
+=======
+          setUserDutyStatus(parsed.email || parsed.id, true).catch(() => {});
+>>>>>>> origin/Salih
         }
       }
     } catch {
@@ -51,7 +55,11 @@ function VolunteerPage({ onLogout, onSOS }) {
             setDispatchedAlerts(adminDispatched);
           }
         })
+<<<<<<< HEAD
         .catch(() => { });
+=======
+        .catch(() => {});
+>>>>>>> origin/Salih
     };
 
     fetchSOS();
@@ -122,16 +130,28 @@ function VolunteerPage({ onLogout, onSOS }) {
     try {
       await createAlert({
         title: newAlert.title,
+<<<<<<< HEAD
         alert_type: "Coast Safety Alert",
+=======
+        alert_type: "Coastal Safety Alert",
+>>>>>>> origin/Salih
         alert_level: newAlert.risk,
         description: `Broadcasted by Volunteer ${guard?.name}: ${newAlert.title}`,
         area: guard?.location || "Kochi",
       });
+<<<<<<< HEAD
       alert(`📢 ALERT BROADCASTED: "${newAlert.title}" saved to database for ${guard?.location} coast zone.`);
       setNewAlert({ title: "", risk: "Medium" });
     } catch (err) {
       console.warn("Broadcast fallback:", err);
       alert(`📢 ALERT BROADCASTED: "${newAlert.title}" for ${guard?.location} coast zone.`);
+=======
+      alert(`📢 ALERT BROADCASTED: "${newAlert.title}" saved to database for ${guard?.location} coastal zone.`);
+      setNewAlert({ title: "", risk: "Medium" });
+    } catch (err) {
+      console.warn("Broadcast fallback:", err);
+      alert(`📢 ALERT BROADCASTED: "${newAlert.title}" for ${guard?.location} coastal zone.`);
+>>>>>>> origin/Salih
       setNewAlert({ title: "", risk: "Medium" });
     } finally {
       setBroadcasting(false);
@@ -158,7 +178,11 @@ function VolunteerPage({ onLogout, onSOS }) {
             left: 0,
             right: 0,
             bottom: 0,
+<<<<<<< HEAD
             background: "rgba(8, 47, 73, 0.35)",
+=======
+            background: "rgba(0, 0, 0, 0.65)",
+>>>>>>> origin/Salih
             backdropFilter: "blur(6px)",
             zIndex: 100,
             display: "flex",
@@ -169,11 +193,18 @@ function VolunteerPage({ onLogout, onSOS }) {
             style={{
               width: "min(340px, 86vw)",
               height: "100%",
+<<<<<<< HEAD
               background: "rgba(242, 251, 255, 0.97)",
               color: "var(--text)",
               borderRight: "1px solid var(--line-strong)",
               padding: "24px 20px",
               boxShadow: "8px 0 32px rgba(8, 100, 140, 0.18)",
+=======
+              background: "#0a192f",
+              borderRight: "1px solid var(--line)",
+              padding: "24px 20px",
+              boxShadow: "4px 0 30px rgba(0,0,0,0.6)",
+>>>>>>> origin/Salih
               display: "flex",
               flexDirection: "column",
               justifyContent: "space-between",
@@ -225,7 +256,11 @@ function VolunteerPage({ onLogout, onSOS }) {
                     marginBottom: "10px",
                   }}
                 >
+<<<<<<< HEAD
                   Official Coast Volunteer
+=======
+                  Official Coastal Volunteer
+>>>>>>> origin/Salih
                 </span>
 
                 <div style={{ fontSize: "13px", color: "var(--muted)", display: "flex", flexDirection: "column", gap: "6px" }}>
@@ -297,6 +332,7 @@ function VolunteerPage({ onLogout, onSOS }) {
       )}
 
       {/* 1. COMPACT TOP HEADER WITH ☰ MENU BUTTON */}
+<<<<<<< HEAD
       <header className="portal-header-bar">
         <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
           <button
@@ -322,6 +358,49 @@ function VolunteerPage({ onLogout, onSOS }) {
             <p className="muted" style={{ fontSize: 13, margin: "2px 0 0" }}>
               📍 {guard.location} Sector · Coast Guard Ops
             </p>
+=======
+      <div
+        style={{
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          marginBottom: "20px",
+          gap: "12px",
+          flexWrap: "wrap",
+        }}
+      >
+        <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
+          <button
+            onClick={() => setMenuOpen(true)}
+            aria-label="Open Volunteer Profile & Settings"
+            style={{
+              background: "var(--card)",
+              border: "1px solid var(--line)",
+              color: "var(--text)",
+              padding: "9px 14px",
+              borderRadius: "12px",
+              cursor: "pointer",
+              display: "flex",
+              alignItems: "center",
+              gap: "8px",
+              fontSize: "14px",
+              fontWeight: 600,
+              boxShadow: "var(--shadow)",
+              transition: "border-color 0.2s, background 0.2s",
+            }}
+          >
+            <span style={{ fontSize: "16px" }}>☰</span>
+            <span style={{ display: "inline-block" }}>Menu</span>
+          </button>
+
+          <div>
+            <h2 style={{ fontSize: "20px", margin: 0, fontWeight: 700 }}>
+              Volunteer Desk: <span style={{ color: "var(--accent)" }}>{guard.name}</span>
+            </h2>
+            <small className="muted" style={{ fontSize: "12.5px" }}>
+              📍 {guard.location} Sector · Coastal Guard Ops
+            </small>
+>>>>>>> origin/Salih
           </div>
         </div>
 
@@ -329,6 +408,7 @@ function VolunteerPage({ onLogout, onSOS }) {
           {/* Duty Toggle Pill */}
           <button
             onClick={toggleDuty}
+<<<<<<< HEAD
             className={onDuty ? "badge-on-duty" : "badge-off-duty"}
             style={{
               padding: "8px 20px",
@@ -344,10 +424,35 @@ function VolunteerPage({ onLogout, onSOS }) {
 
       {/* LIVE OPERATIONAL WEATHER */}
       <WeatherCard title="🌊 Operational Coast Weather (Live)" />
+=======
+            style={{
+              padding: "8px 18px",
+              borderRadius: "999px",
+              border: "none",
+              fontWeight: 700,
+              fontSize: "13px",
+              cursor: "pointer",
+              background: onDuty ? "rgba(34, 197, 94, 0.2)" : "rgba(239, 68, 68, 0.2)",
+              color: onDuty ? "var(--low)" : "var(--high)",
+              display: "flex",
+              alignItems: "center",
+              gap: "6px",
+            }}
+          >
+            <span>{onDuty ? "🟢" : "🔴"}</span>
+            <span>{onDuty ? "ON DUTY" : "OFF DUTY"}</span>
+          </button>
+        </div>
+      </div>
+
+      {/* LIVE OPERATIONAL WEATHER */}
+      <WeatherCard title="🌊 Operational Coastal Weather (Live)" />
+>>>>>>> origin/Salih
 
       {/* 🚨 DISPATCHED EMERGENCY CALLS FROM ADMIN */}
       {dispatchedAlerts.length > 0 && (
         <div
+<<<<<<< HEAD
           className="glass"
           style={{
             background: "var(--card)",
@@ -357,13 +462,29 @@ function VolunteerPage({ onLogout, onSOS }) {
             padding: "26px",
             marginBottom: "28px",
             boxShadow: "var(--shadow)",
+=======
+          style={{
+            background: "linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(15, 39, 64, 0.95) 100%)",
+            border: "2px solid var(--high)",
+            borderRadius: "20px",
+            padding: "26px",
+            marginBottom: "28px",
+            boxShadow: "0 8px 30px rgba(239, 68, 68, 0.25)",
+>>>>>>> origin/Salih
           }}
         >
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "16px", flexWrap: "wrap", gap: "10px" }}>
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <span style={{ fontSize: "28px" }}>🚨</span>
               <div>
+<<<<<<< HEAD
                 <h3 style={{ margin: 0, color: "var(--high)" }}>Emergency Dispatches from Admin Desk</h3>
+=======
+                <h3 style={{ margin: 0, color: "var(--high)" }}>HIGH PRIORITY: Emergency Dispatches from Admin Desk</h3>
+                <p className="muted" style={{ fontSize: "13px", marginTop: "2px" }}>
+                  Admin has accepted distress calls and dispatched them to registered coastal volunteers.
+                </p>
+>>>>>>> origin/Salih
               </div>
             </div>
             <span
@@ -388,6 +509,7 @@ function VolunteerPage({ onLogout, onSOS }) {
                 <div
                   key={sos.incident_id}
                   style={{
+<<<<<<< HEAD
                     background: "linear-gradient(135deg, #071b2e 0%, #0f2942 100%)",
                     border: "1px solid rgba(56, 189, 248, 0.25)",
                     borderRadius: "var(--radius-sm)",
@@ -395,6 +517,13 @@ function VolunteerPage({ onLogout, onSOS }) {
                     borderLeft: isResponding ? "4px solid #38bdf8" : "4px solid #ef4444",
                     boxShadow: "0 10px 26px rgba(2, 12, 24, 0.35)",
                     color: "#f8fafc",
+=======
+                    background: "var(--card)",
+                    border: "1px solid var(--line)",
+                    borderRadius: "14px",
+                    padding: "18px",
+                    borderLeft: isResponding ? "4px solid var(--accent)" : "4px solid var(--high)",
+>>>>>>> origin/Salih
                     display: "flex",
                     justifyContent: "space-between",
                     alignItems: "center",
@@ -403,22 +532,35 @@ function VolunteerPage({ onLogout, onSOS }) {
                   }}
                 >
                   <div style={{ flex: "1 1 280px" }}>
+<<<<<<< HEAD
                     <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "6px", flexWrap: "wrap" }}>
                       <b style={{ color: "#ffffff", fontSize: "15px" }}>📍 {sos.place} ({sos.district})</b>
+=======
+                    <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "4px" }}>
+                      <b>📍 {sos.place} ({sos.district})</b>
+>>>>>>> origin/Salih
                       <span
                         style={{
                           fontSize: "11px",
                           fontWeight: 700,
+<<<<<<< HEAD
                           padding: "3px 10px",
                           borderRadius: "999px",
                           background: isResponding ? "rgba(56, 189, 248, 0.2)" : "rgba(239, 68, 68, 0.22)",
                           color: isResponding ? "#7dd3fc" : "#fca5a5",
                           border: isResponding ? "1px solid rgba(56, 189, 248, 0.4)" : "1px solid rgba(239, 68, 68, 0.45)",
+=======
+                          padding: "2px 8px",
+                          borderRadius: "999px",
+                          background: isResponding ? "rgba(34, 211, 238, 0.2)" : "rgba(239, 68, 68, 0.2)",
+                          color: isResponding ? "var(--accent)" : "var(--high)",
+>>>>>>> origin/Salih
                         }}
                       >
                         {isResponding ? "YOU ARE RESPONDING" : "NEW ADMIN DISPATCH"}
                       </span>
                     </div>
+<<<<<<< HEAD
                     <p style={{ fontSize: "14px", margin: "6px 0", color: "#e2e8f0", background: "rgba(6, 20, 34, 0.75)", border: "1px solid rgba(148, 163, 184, 0.2)", padding: "8px 12px", borderRadius: "8px" }}>
                       {sos.description || sos.title}
                     </p>
@@ -426,6 +568,15 @@ function VolunteerPage({ onLogout, onSOS }) {
                       <span>📞 Contact: <b style={{ color: "#f8fafc" }}>{sos.reporter_phone || "Not provided"}</b></span>
                       {sos.latitude && sos.longitude && (
                         <span>🌐 GPS: <b style={{ color: "#7dd3fc" }}>{Number(sos.latitude).toFixed(4)}, {Number(sos.longitude).toFixed(4)}</b></span>
+=======
+                    <p style={{ fontSize: "14px", margin: "4px 0", color: "var(--text)" }}>
+                      {sos.description || sos.title}
+                    </p>
+                    <div style={{ display: "flex", gap: "14px", fontSize: "12px", color: "var(--muted)", marginTop: "6px" }}>
+                      <span>📞 Contact: <b>{sos.reporter_phone || "Not provided"}</b></span>
+                      {sos.latitude && sos.longitude && (
+                        <span>🌐 GPS: {Number(sos.latitude).toFixed(4)}, {Number(sos.longitude).toFixed(4)}</span>
+>>>>>>> origin/Salih
                       )}
                     </div>
                   </div>
@@ -445,9 +596,15 @@ function VolunteerPage({ onLogout, onSOS }) {
                         style={{
                           padding: "8px 18px",
                           fontSize: "13px",
+<<<<<<< HEAD
                           background: "var(--safe, #059669)",
                           borderColor: "var(--safe, #059669)",
                           color: "#ffffff",
+=======
+                          background: "var(--low)",
+                          borderColor: "var(--low)",
+                          color: "#04202e",
+>>>>>>> origin/Salih
                           fontWeight: 700,
                         }}
                         onClick={() => handleVolunteerResolve(sos.incident_id)}

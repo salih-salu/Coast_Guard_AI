@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { getLiveWeatherByCoords } from "../services/weather_api";
+<<<<<<< HEAD
 import { getWeatherRiskPrediction } from "../services/api";
 
 function WeatherCard({ title = "🌤️ Live Coast Weather" }) {
@@ -7,11 +8,18 @@ function WeatherCard({ title = "🌤️ Live Coast Weather" }) {
     const [gpsEnabled, setGpsEnabled] = useState(true);
     const [riskPrediction, setRiskPrediction] = useState(null);
     const [loadingRisk, setLoadingRisk] = useState(false);
+=======
+
+function WeatherCard({ title = "🌤️ Live Coastal Weather" }) {
+    const [weather, setWeather] = useState(null);
+    const [gpsEnabled, setGpsEnabled] = useState(true);
+>>>>>>> origin/Salih
 
     const loadWeather = async (lat, lon) => {
         try {
             const live = await getLiveWeatherByCoords(lat, lon);
             setWeather(live);
+<<<<<<< HEAD
 
             // Fetch live ML AI Risk Prediction
             setLoadingRisk(true);
@@ -23,6 +31,8 @@ function WeatherCard({ title = "🌤️ Live Coast Weather" }) {
                 })
                 .catch((e) => console.warn("Risk prediction fetch err:", e))
                 .finally(() => setLoadingRisk(false));
+=======
+>>>>>>> origin/Salih
         } catch (err) {
             console.warn("Weather load error:", err);
         }
@@ -39,7 +49,11 @@ function WeatherCard({ title = "🌤️ Live Coast Weather" }) {
                     setGpsEnabled(false);
                     setWeather(null);
                 },
+<<<<<<< HEAD
                 { enableHighAccuracy: true, timeout: 20000, maximumAge: 0 }
+=======
+                { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 }
+>>>>>>> origin/Salih
             );
         } else {
             setGpsEnabled(false);
@@ -53,6 +67,7 @@ function WeatherCard({ title = "🌤️ Live Coast Weather" }) {
 
     const safe = weather && Number(weather.wave_height || 0) < 2.5 && Number(weather.wind_speed || 0) < 35;
 
+<<<<<<< HEAD
     // AI Risk status colors and badges
     const riskLevel = riskPrediction?.data?.risk_level || (safe ? "LOW" : "MODERATE");
     const alertColour = riskPrediction?.data?.alert_colour || (safe ? "Green" : "Yellow");
@@ -77,6 +92,12 @@ function WeatherCard({ title = "🌤️ Live Coast Weather" }) {
                         🤖 AI Risk: {riskLevel} ({alertColour} Alert)
                     </span>
                 )}
+=======
+    return (
+        <section className="dashboard-weather" id="weather" style={{ marginBottom: "24px" }}>
+            <div className="section-header">
+                <h2 className="section-title">{title}</h2>
+>>>>>>> origin/Salih
             </div>
 
             {!gpsEnabled ? (
@@ -93,13 +114,18 @@ function WeatherCard({ title = "🌤️ Live Coast Weather" }) {
                     <div style={{ fontSize: "36px", marginBottom: "8px" }}>📡</div>
                     <h3 style={{ fontSize: "17px", marginBottom: "6px" }}>Location is Turned Off</h3>
                     <p className="muted" style={{ fontSize: "13.5px", maxWidth: "340px", margin: "0 auto 16px" }}>
+<<<<<<< HEAD
                         Turn on device GPS to view real-time sea wave height, wind, and AI coast risk alerts.
+=======
+                        Turn on device GPS to view real-time sea wave height, wind, and coastal surge alerts.
+>>>>>>> origin/Salih
                     </p>
                     <button className="btn btn-primary" onClick={requestGps}>
                         Turn On Location 📍
                     </button>
                 </div>
             ) : weather ? (
+<<<<<<< HEAD
                 <div className="weather-card" style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
                     <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "16px", alignItems: "center" }}>
                         <div className="weather-main">
@@ -218,10 +244,53 @@ function WeatherCard({ title = "🌤️ Live Coast Weather" }) {
             ) : (
                 <div className="weather-card empty-card">
                     <p className="message">Detecting live coast telemetry & AI risk…</p>
+=======
+                <div className="weather-card">
+                    <div className="weather-main">
+                        <p className="location">📍 {weather.location}</p>
+                        <div className="temp">{weather.temp}°C</div>
+                        <p className="condition">{weather.condition}</p>
+
+                        <span className={`status ${safe ? "safe" : "danger"}`}>
+                            {safe ? "✅ Safe to go to sea" : "⚠️ High Surge - Caution advised"}
+                        </span>
+                    </div>
+
+                    <div className="weather-grid">
+                        <div className="mini">
+                            <span className="mini-icon">🌊</span>
+                            <b>{weather.wave_height} m</b>
+                            <small>Wave height</small>
+                        </div>
+                        <div className="mini">
+                            <span className="mini-icon">💨</span>
+                            <b>{weather.wind_speed} km/h</b>
+                            <small>Wind speed</small>
+                        </div>
+                        <div className="mini">
+                            <span className="mini-icon">💧</span>
+                            <b>{weather.humidity}%</b>
+                            <small>Humidity</small>
+                        </div>
+                        <div className="mini">
+                            <span className="mini-icon">👁️</span>
+                            <b>{weather.visibility} km</b>
+                            <small>Visibility</small>
+                        </div>
+                    </div>
+                </div>
+            ) : (
+                <div className="weather-card empty-card">
+                    <p className="message">Detecting live coastal telemetry…</p>
+>>>>>>> origin/Salih
                 </div>
             )}
         </section>
     );
 }
 
+<<<<<<< HEAD
 export default WeatherCard;
+=======
+export default WeatherCard;
+>>>>>>> origin/Salih

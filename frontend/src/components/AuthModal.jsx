@@ -111,7 +111,11 @@ function AuthModal({ mode, setMode, onClose, onLoginSuccess }) {
         <button className="close" onClick={onClose}>✕</button>
         <h3>{isLogin ? "Welcome back" : "Create your account"}</h3>
         <p className="muted">
+<<<<<<< HEAD
           {isLogin ? "Login to access your dashboard." : "Register to receive localized coast alerts."}
+=======
+          {isLogin ? "Login to access your dashboard." : "Register to receive localized coastal alerts."}
+>>>>>>> origin/Salih
         </p>
 
         <form onSubmit={handleSubmit}>
@@ -140,7 +144,11 @@ function AuthModal({ mode, setMode, onClose, onLoginSuccess }) {
                   onChange={handleChange}
                   required
                 >
+<<<<<<< HEAD
                   <option value="resident">Coast Resident / Living near shore</option>
+=======
+                  <option value="resident">Coastal Resident / Living near shore</option>
+>>>>>>> origin/Salih
                   <option value="fisherman">Fisherman / Seafarer</option>
                   <option value="tourist">Visitor / Tourist</option>
                 </select>

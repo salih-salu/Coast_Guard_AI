@@ -1,10 +1,18 @@
 from contextlib import asynccontextmanager
 
+<<<<<<< HEAD
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 
 from . import database
 from .routers import admin, alerts, assignments, chat, contacts, incidents, location, messages, precaution, shelters, sos, users, volunteers, weather
+=======
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from . import database
+from .routers import admin, alerts, assignments, contacts, incidents, location, messages, precaution, shelters, sos, users, volunteers, weather
+>>>>>>> origin/Salih
 
 
 @asynccontextmanager
@@ -31,6 +39,7 @@ app.add_middleware(
 )
 
 
+<<<<<<< HEAD
 @app.middleware("http")
 async def attach_user_from_headers(request: Request, call_next):
     uid = request.headers.get("X-User-Id")
@@ -43,6 +52,8 @@ async def attach_user_from_headers(request: Request, call_next):
     return await call_next(request)
 
 
+=======
+>>>>>>> origin/Salih
 @app.get("/health", tags=["System"])
 def health():
     try:
@@ -58,7 +69,10 @@ app.include_router(alerts.router)
 app.include_router(contacts.router)
 app.include_router(precaution.router)
 app.include_router(weather.router)
+<<<<<<< HEAD
 app.include_router(chat.router)
+=======
+>>>>>>> origin/Salih
 app.include_router(sos.router)
 app.include_router(incidents.router)
 app.include_router(messages.router)

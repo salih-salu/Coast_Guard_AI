@@ -1,12 +1,21 @@
+<<<<<<< HEAD
 /* ========== Chatbot Floating Action Button & Box ========== */
 .chat-fab {
   position: fixed;
   bottom: 24px;
   right: 24px;
+=======
+/* ========== Chatbot ========== */
+.chat-fab {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+>>>>>>> origin/Salih
   width: 56px;
   height: 56px;
   border-radius: 50%;
   border: none;
+<<<<<<< HEAD
   background: linear-gradient(135deg, #2dd4bf, #0284c7);
   color: #ffffff;
   font-size: 26px;
@@ -22,11 +31,26 @@
 .chat-fab:hover {
   transform: translateY(-3px) scale(1.06);
   box-shadow: 0 12px 32px rgba(45, 212, 191, 0.6);
+=======
+  background: linear-gradient(135deg, #38bdf8, #0284c7);
+  color: #ffffff;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 40;
+  box-shadow: 0 8px 24px rgba(14, 165, 233, 0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.chat-fab:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(14, 165, 233, 0.55);
+>>>>>>> origin/Salih
 }
 
 .chat-box {
   position: fixed;
   bottom: 90px;
+<<<<<<< HEAD
   right: 24px;
   width: 440px;
   max-width: calc(100vw - 32px);
@@ -53,12 +77,28 @@
     opacity: 1;
     transform: translateY(0) scale(1);
   }
+=======
+  right: 22px;
+  width: 340px;
+  max-width: calc(100vw - 44px);
+  height: 440px;
+  max-height: calc(100vh - 110px);
+  background: var(--card-solid);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 40;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6);
+>>>>>>> origin/Salih
 }
 
 .chat-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
+<<<<<<< HEAD
   padding: 14px 18px;
   background: linear-gradient(100deg, #0369a1, #0284c7);
   color: #ffffff;
@@ -85,11 +125,26 @@
 
 .chat-head button:hover {
   background: rgba(255, 255, 255, 0.3);
+=======
+  padding: 12px 16px;
+  background: linear-gradient(100deg, #0369a1, #0284c7);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.chat-head button {
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+>>>>>>> origin/Salih
 }
 
 .chat-msgs {
   flex: 1;
   overflow-y: auto;
+<<<<<<< HEAD
   padding: 18px;
   display: flex;
   flex-direction: column;
@@ -123,19 +178,56 @@
   align-self: flex-end;
   border-bottom-right-radius: 4px;
   box-shadow: 0 4px 14px rgba(45, 212, 191, 0.3);
+=======
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: rgba(7, 14, 27, 0.6);
+}
+
+.msg {
+  max-width: 84%;
+  padding: 9px 13px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.msg.bot {
+  background: rgba(30, 58, 95, 0.75);
+  color: #e0f2fe;
+  align-self: flex-start;
+  border: 1px solid var(--line);
+}
+
+.msg.user {
+  background: var(--accent);
+  color: #04243a;
+  align-self: flex-end;
+>>>>>>> origin/Salih
 }
 
 .chat-form {
   display: flex;
+<<<<<<< HEAD
   gap: 10px;
   padding: 12px 14px;
   border-top: 1px solid rgba(147, 197, 253, 0.2);
   background: rgba(11, 26, 45, 0.95);
+=======
+  gap: 8px;
+  padding: 10px;
+  border-top: 1px solid var(--line);
+  background: var(--card-solid);
+>>>>>>> origin/Salih
 }
 
 .chat-form input {
   flex: 1;
   min-width: 0;
+<<<<<<< HEAD
   padding: 12px 14px;
   background: rgba(7, 14, 27, 0.85);
   border: 1px solid rgba(147, 197, 253, 0.25);
@@ -176,6 +268,38 @@
 .chat-form button:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+=======
+  padding: 10px 12px;
+  background: rgba(7, 14, 27, 0.7);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--text);
+  outline: none;
+  font-family: inherit;
+}
+
+.chat-form input:focus {
+  border-color: var(--accent);
+}
+
+.chat-form input::placeholder {
+  color: #7b8ba3;
+}
+
+.chat-form button {
+  padding: 0 16px;
+  background: var(--accent);
+  color: #04243a;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.chat-form button:hover {
+  background: #7dd3fc;
+>>>>>>> origin/Salih
 }
 
 .chat-msgs::-webkit-scrollbar {
@@ -183,6 +307,7 @@
 }
 
 .chat-msgs::-webkit-scrollbar-thumb {
+<<<<<<< HEAD
   background: #2563eb55;
   border-radius: 10px;
 }
@@ -201,3 +326,9 @@
     max-height: 85vh;
   }
 }
+=======
+  background: #2c5d8f;
+  border-radius: 10px;
+}
+
+>>>>>>> origin/Salih

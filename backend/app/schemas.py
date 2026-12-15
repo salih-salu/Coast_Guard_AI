@@ -120,7 +120,11 @@ class UserRegister(BaseModel):
     role: Literal["admin", "authority", "citizen", "volunteer"] = "citizen"
     user_type: str | None = "resident"  # <-- Added: fisherman, resident, tourist, etc.
     location: str | None = None
+<<<<<<< HEAD
     password: str = Field(min_length=6, max_length=100)
 
 class ChatRequest(BaseModel):
     message: str = Field(min_length=1, max_length=1000)
+=======
+    password: str = Field(min_length=6, max_length=100)
+>>>>>>> origin/Salih

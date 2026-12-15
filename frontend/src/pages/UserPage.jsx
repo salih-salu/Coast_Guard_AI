@@ -86,7 +86,11 @@ function UserPage({ onLogout, onSOS }) {
   if (loading || !user) {
     return (
       <div className="container" style={{ padding: "80px 24px", textAlign: "center" }}>
+<<<<<<< HEAD
         <p className="message">Loading your coast safety dashboard…</p>
+=======
+        <p className="message">Loading your coastal safety dashboard…</p>
+>>>>>>> origin/Salih
       </div>
     );
   }
@@ -103,11 +107,38 @@ function UserPage({ onLogout, onSOS }) {
       {menuOpen && (
         <div
           onClick={() => setMenuOpen(false)}
+<<<<<<< HEAD
           className="drawer-backdrop"
         >
           <div
             onClick={(e) => e.stopPropagation()}
             className="drawer-panel"
+=======
+          style={{
+            position: "fixed",
+            inset: 0,
+            background: "rgba(0,0,0,0.7)",
+            backdropFilter: "blur(8px)",
+            zIndex: 1000,
+            display: "flex",
+          }}
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            style={{
+              width: "min(340px, 88vw)",
+              height: "100%",
+              background: "#0a1628",
+              borderRight: "1px solid rgba(148,163,184,0.12)",
+              padding: "28px 22px",
+              boxShadow: "8px 0 40px rgba(0,0,0,0.5)",
+              display: "flex",
+              flexDirection: "column",
+              justifyContent: "space-between",
+              overflowY: "auto",
+              animation: "drawerSlideIn 0.22s ease-out",
+            }}
+>>>>>>> origin/Salih
           >
             <div>
               {/* Drawer header */}
@@ -118,11 +149,19 @@ function UserPage({ onLogout, onSOS }) {
                   alignItems: "center",
                   marginBottom: 24,
                   paddingBottom: 16,
+<<<<<<< HEAD
                   borderBottom: "1px solid var(--line)",
                 }}
               >
                 <span style={{ fontSize: 16, fontWeight: 700, color: "var(--accent)", letterSpacing: "0.02em", fontFamily: "var(--font-display)" }}>
                   Citizen Directory & Profile
+=======
+                  borderBottom: "1px solid rgba(148,163,184,0.12)",
+                }}
+              >
+                <span style={{ fontSize: 15, fontWeight: 600, color: "var(--accent)", letterSpacing: "0.02em" }}>
+                  Profile & Directory
+>>>>>>> origin/Salih
                 </span>
                 <button
                   onClick={() => setMenuOpen(false)}
@@ -143,11 +182,20 @@ function UserPage({ onLogout, onSOS }) {
 
               {/* Profile card */}
               <div
+<<<<<<< HEAD
                 className="glass"
                 style={{
                   padding: "20px 18px",
                   marginBottom: 24,
                   background: "rgba(3, 26, 24, 0.65)",
+=======
+                style={{
+                  background: "rgba(15, 23, 42, 0.6)",
+                  border: "1px solid rgba(148,163,184,0.12)",
+                  borderRadius: 16,
+                  padding: "20px 18px",
+                  marginBottom: 28,
+>>>>>>> origin/Salih
                 }}
               >
                 <div
@@ -155,17 +203,25 @@ function UserPage({ onLogout, onSOS }) {
                     width: 48,
                     height: 48,
                     borderRadius: 14,
+<<<<<<< HEAD
                     background: "rgba(98, 214, 189, 0.16)",
+=======
+                    background: "rgba(34, 211, 238, 0.12)",
+>>>>>>> origin/Salih
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
                     fontSize: 22,
                     marginBottom: 14,
+<<<<<<< HEAD
                     border: "1px solid rgba(98, 214, 189, 0.3)",
+=======
+>>>>>>> origin/Salih
                   }}
                 >
                   👤
                 </div>
+<<<<<<< HEAD
                 <h3 style={{ margin: "0 0 6px", fontSize: 18, fontWeight: 700, color: "var(--text)" }}>{displayName}</h3>
                 <span
                   style={{
@@ -176,17 +232,36 @@ function UserPage({ onLogout, onSOS }) {
                     color: isFisherman ? "var(--accent-aqua)" : "var(--accent)",
                     border: isFisherman ? "1px solid rgba(98, 214, 189, 0.35)" : "1px solid rgba(227, 181, 122, 0.35)",
                     fontWeight: 700,
+=======
+                <h3 style={{ margin: "0 0 6px", fontSize: 17, fontWeight: 650 }}>{displayName}</h3>
+                <span
+                  style={{
+                    fontSize: 11,
+                    padding: "3px 10px",
+                    borderRadius: 999,
+                    background: isFisherman ? "rgba(2, 132, 199, 0.2)" : "rgba(13, 148, 136, 0.2)",
+                    color: isFisherman ? "#38bdf8" : "#2dd4bf",
+                    fontWeight: 600,
+>>>>>>> origin/Salih
                     letterSpacing: "0.03em",
                     display: "inline-block",
                     marginBottom: 14,
                   }}
                 >
+<<<<<<< HEAD
                   {isFisherman ? "Registered Marine Fisherman" : "Coast Resident"}
+=======
+                  {isFisherman ? "Registered Fisherman" : "Coastal Resident"}
+>>>>>>> origin/Salih
                 </span>
 
                 <div style={{ fontSize: 13, color: "var(--muted)", display: "flex", flexDirection: "column", gap: 8 }}>
                   <div>
+<<<<<<< HEAD
                     District · <b style={{ color: "var(--text)", fontWeight: 600 }}>{user.location || "Kerala Coast"}</b>
+=======
+                    District · <b style={{ color: "var(--text)", fontWeight: 550 }}>{user.location || "Kerala Coast"}</b>
+>>>>>>> origin/Salih
                   </div>
                   <div style={{ wordBreak: "break-all" }}>
                     {user.email}
@@ -200,8 +275,13 @@ function UserPage({ onLogout, onSOS }) {
                 <h4
                   style={{
                     fontSize: 12,
+<<<<<<< HEAD
                     fontWeight: 700,
                     color: "var(--muted-soft)",
+=======
+                    fontWeight: 650,
+                    color: "var(--muted)",
+>>>>>>> origin/Salih
                     letterSpacing: "0.06em",
                     textTransform: "uppercase",
                     marginBottom: 12,
@@ -219,6 +299,7 @@ function UserPage({ onLogout, onSOS }) {
                         alignItems: "center",
                         gap: 12,
                         padding: "12px 14px",
+<<<<<<< HEAD
                         background: "rgba(6, 48, 44, 0.5)",
                         borderRadius: 12,
                         border: "1px solid var(--line)",
@@ -226,6 +307,15 @@ function UserPage({ onLogout, onSOS }) {
                         textDecoration: "none",
                         fontSize: 13,
                         transition: "all 0.15s ease",
+=======
+                        background: "rgba(15, 23, 42, 0.5)",
+                        borderRadius: 12,
+                        border: "1px solid rgba(148,163,184,0.1)",
+                        color: "var(--text)",
+                        textDecoration: "none",
+                        fontSize: 13,
+                        transition: "border-color 0.15s",
+>>>>>>> origin/Salih
                       }}
                     >
                       <span style={{ fontSize: 18, width: 24, textAlign: "center" }}>{c.icon || "📞"}</span>
@@ -240,7 +330,11 @@ function UserPage({ onLogout, onSOS }) {
                         >
                           {c.name}
                         </div>
+<<<<<<< HEAD
                         <small style={{ color: "var(--accent-aqua)", fontSize: 12, fontWeight: 700 }}>{c.number}</small>
+=======
+                        <small style={{ color: "var(--accent)", fontSize: 12 }}>{c.number}</small>
+>>>>>>> origin/Salih
                       </div>
                     </a>
                   ))}
@@ -249,11 +343,19 @@ function UserPage({ onLogout, onSOS }) {
             </div>
 
             {/* Logout */}
+<<<<<<< HEAD
             <div style={{ paddingTop: 20, borderTop: "1px solid var(--line)", marginTop: 24 }}>
               <button
                 className="btn btn-ghost full"
                 onClick={handleLogout}
                 style={{ width: "100%", justifyContent: "center", fontWeight: 600 }}
+=======
+            <div style={{ paddingTop: 20, borderTop: "1px solid rgba(148,163,184,0.12)", marginTop: 24 }}>
+              <button
+                className="btn btn-ghost full"
+                onClick={handleLogout}
+                style={{ width: "100%", justifyContent: "center", fontWeight: 550 }}
+>>>>>>> origin/Salih
               >
                 Sign out
               </button>
@@ -263,11 +365,25 @@ function UserPage({ onLogout, onSOS }) {
       )}
 
       {/* ─── TOP BAR ──────────────────────────────────────────────────────── */}
+<<<<<<< HEAD
       <header className="portal-header-bar">
+=======
+      <header
+        style={{
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          marginBottom: 28,
+          gap: 16,
+          flexWrap: "wrap",
+        }}
+      >
+>>>>>>> origin/Salih
         <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
           <button
             onClick={() => setMenuOpen(true)}
             aria-label="Open menu"
+<<<<<<< HEAD
             className="btn btn-ghost"
             style={{
               padding: "9px 15px",
@@ -287,6 +403,33 @@ function UserPage({ onLogout, onSOS }) {
             </h1>
             <p className="muted" style={{ fontSize: 13, margin: "2px 0 0" }}>
               📍 {user.location || "Kerala Coast"} · {isFisherman ? "Registered Fisherman" : "Coast Resident"}
+=======
+            style={{
+              background: "var(--card)",
+              border: "1px solid var(--line)",
+              color: "var(--text)",
+              padding: "10px 14px",
+              borderRadius: 12,
+              cursor: "pointer",
+              display: "flex",
+              alignItems: "center",
+              gap: 8,
+              fontSize: 14,
+              fontWeight: 600,
+              boxShadow: "var(--shadow)",
+            }}
+          >
+            <span style={{ fontSize: 15 }}>☰</span>
+            Menu
+          </button>
+
+          <div>
+            <h1 style={{ fontSize: 20, margin: 0, fontWeight: 700, letterSpacing: "-0.02em" }}>
+              Hi, <span style={{ color: "var(--accent)" }}>{displayName}</span>
+            </h1>
+            <p className="muted" style={{ fontSize: 13, margin: "3px 0 0" }}>
+              {user.location || "Kerala Coast"} · {isFisherman ? "Fisherman" : "Resident"}
+>>>>>>> origin/Salih
             </p>
           </div>
         </div>
@@ -295,6 +438,7 @@ function UserPage({ onLogout, onSOS }) {
           className="btn btn-sos"
           onClick={onSOS}
           style={{
+<<<<<<< HEAD
             padding: "10px 22px",
             fontSize: 14,
             fontWeight: 700,
@@ -302,6 +446,16 @@ function UserPage({ onLogout, onSOS }) {
           }}
         >
           🚨 Emergency SOS
+=======
+            padding: "10px 20px",
+            fontSize: 13.5,
+            fontWeight: 700,
+            letterSpacing: "0.02em",
+            borderRadius: 12,
+          }}
+        >
+          Emergency SOS
+>>>>>>> origin/Salih
         </button>
       </header>
 
@@ -324,7 +478,11 @@ function UserPage({ onLogout, onSOS }) {
         <section style={{ display: "flex", flexDirection: "column" }}>
           <div className="section-header" style={{ marginBottom: 12 }}>
             <h2 className="section-title" style={{ fontSize: 16, fontWeight: 650, margin: 0 }}>
+<<<<<<< HEAD
               {isFisherman ? "Seafarer Safety Guidelines" : "Coast Resident Precautions"}
+=======
+              {isFisherman ? "Seafarer Safety Guidelines" : "Coastal Resident Precautions"}
+>>>>>>> origin/Salih
             </h2>
           </div>
 
@@ -383,6 +541,7 @@ function UserPage({ onLogout, onSOS }) {
         </section>
       </div>
 
+<<<<<<< HEAD
       {/* ─── LIVE RESCUE STATUS (BOTTOM SECTION) ───────────────────────────── */}
       {mySOSList.length > 0 && (
         <section
@@ -394,12 +553,66 @@ function UserPage({ onLogout, onSOS }) {
             background: "linear-gradient(135deg, #061826 0%, #0b2538 100%)",
             boxShadow: "0 16px 38px rgba(2, 12, 24, 0.45)",
             color: "#f8fafc",
+=======
+      {/* ─── LOCAL ALERTS ─────────────────────────────────────────────────── */}
+      <section>
+        <div className="section-header" style={{ marginBottom: 14 }}>
+          <h2 className="section-title" style={{ fontSize: 16, fontWeight: 650, margin: 0 }}>
+            Recent Coastal Advisories
+          </h2>
+        </div>
+
+        {localAlerts.length > 0 ? (
+          <div className="alert-grid">
+            {localAlerts.map((a) => {
+              const riskKey = (a.alert_level || a.risk || "medium").toLowerCase();
+              return (
+                <div key={a.alert_id || a.id} className={`alert-card ${riskKey}`}>
+                  <div className="alert-top">
+                    <h4>📍 {a.affected_district || a.location || "Coastal Kerala"}</h4>
+                    <span className={`risk ${riskKey}`}>
+                      {(a.alert_level || a.risk || "MEDIUM").toUpperCase()}
+                    </span>
+                  </div>
+                  <p>{a.title || a.type || a.description}</p>
+                </div>
+              );
+            })}
+          </div>
+        ) : (
+          <div
+            style={{
+              background: "var(--card)",
+              padding: "22px 24px",
+              borderRadius: 14,
+              border: "1px solid var(--line)",
+            }}
+          >
+            <p className="muted" style={{ margin: 0, fontSize: 14 }}>
+              No critical coastal alerts currently issued for your region. Sea conditions are within normal limits.
+            </p>
+          </div>
+        )}
+      </section>
+
+      {/* ─── LIVE RESCUE STATUS (BOTTOM SECTION) ───────────────────────────── */}
+      {mySOSList.length > 0 && (
+        <section
+          style={{
+            background: "linear-gradient(160deg, rgba(239,68,68,0.07) 0%, rgba(15,23,42,0.85) 100%)",
+            border: "1px solid rgba(239,68,68,0.25)",
+            borderRadius: 18,
+            padding: "22px 24px",
+            marginTop: 32,
+            boxShadow: "0 10px 32px rgba(0,0,0,0.25)",
+>>>>>>> origin/Salih
           }}
         >
           <div
             style={{
               display: "flex",
               justifyContent: "space-between",
+<<<<<<< HEAD
               alignItems: "center",
               marginBottom: 20,
               flexWrap: "wrap",
@@ -428,6 +641,36 @@ function UserPage({ onLogout, onSOS }) {
           </div>
 
           <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+=======
+              alignItems: "flex-start",
+              marginBottom: 18,
+              flexWrap: "wrap",
+              gap: 12,
+            }}
+          >
+            <div>
+              <h2 style={{ margin: 0, fontSize: 16, fontWeight: 650 }}>Live Rescue Status</h2>
+              <p className="muted" style={{ fontSize: 12.5, margin: "4px 0 0" }}>
+                Real-time tracking of your emergency request
+              </p>
+            </div>
+            <span
+              style={{
+                fontSize: 11,
+                fontWeight: 700,
+                padding: "5px 12px",
+                borderRadius: 999,
+                background: "rgba(34,211,238,0.12)",
+                color: "var(--accent)",
+                letterSpacing: "0.04em",
+              }}
+            >
+              LIVE
+            </span>
+          </div>
+
+          <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+>>>>>>> origin/Salih
             {mySOSList.slice(0, 3).map((sos) => {
               const status = sos.status || "";
               const isReported = ["reported", "in_progress", "verified", "resolved"].includes(status);
@@ -439,13 +682,18 @@ function UserPage({ onLogout, onSOS }) {
                 { label: "SOS Sent", sub: "Delivered", active: isReported, icon: "1" },
                 { label: "Admin Accepted", sub: isDispatched ? "Dispatched" : "Awaiting", active: isDispatched, icon: "2" },
                 { label: "Volunteer", sub: isConfirmed ? "On site" : "Awaiting", active: isConfirmed, icon: "3" },
+<<<<<<< HEAD
                 { label: "Resolved", sub: isResolved ? "" : "In progress", active: isResolved, icon: "4" },
+=======
+                { label: "Resolved", sub: isResolved ? "Safe" : "In progress", active: isResolved, icon: "4" },
+>>>>>>> origin/Salih
               ];
 
               return (
                 <div
                   key={sos.incident_id}
                   style={{
+<<<<<<< HEAD
                     background: "rgba(15, 36, 56, 0.92)",
                     border: "1px solid rgba(56, 189, 248, 0.22)",
                     borderRadius: "var(--radius-sm)",
@@ -459,6 +707,21 @@ function UserPage({ onLogout, onSOS }) {
                           : "#ef4444"
                       }`,
                     boxShadow: "0 8px 24px rgba(2, 12, 24, 0.35)",
+=======
+                    background: "rgba(15,23,42,0.7)",
+                    border: "1px solid rgba(148,163,184,0.12)",
+                    borderRadius: 14,
+                    padding: "16px 18px",
+                    borderLeft: `4px solid ${
+                      isResolved
+                        ? "var(--low)"
+                        : isConfirmed
+                        ? "var(--accent)"
+                        : isDispatched
+                        ? "var(--medium)"
+                        : "var(--high)"
+                    }`,
+>>>>>>> origin/Salih
                   }}
                 >
                   <div
@@ -471,11 +734,19 @@ function UserPage({ onLogout, onSOS }) {
                       gap: 8,
                     }}
                   >
+<<<<<<< HEAD
                     <b style={{ fontSize: 15, color: "#ffffff" }}>
                       Incident #{sos.incident_id} · 📍 {sos.place} ({sos.district})
                     </b>
                     <small style={{ fontSize: 12.5, color: "#94a3b8" }}>
                       🕒 Reported: {new Date(sos.reported_at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}
+=======
+                    <b style={{ fontSize: 14 }}>
+                      Incident #{sos.incident_id} · {sos.place} ({sos.district})
+                    </b>
+                    <small className="muted" style={{ fontSize: 12 }}>
+                      {new Date(sos.reported_at).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}
+>>>>>>> origin/Salih
                     </small>
                   </div>
 
@@ -483,15 +754,22 @@ function UserPage({ onLogout, onSOS }) {
                   <div
                     style={{
                       display: "grid",
+<<<<<<< HEAD
                       gridTemplateColumns: "repeat(auto-fit, minmax(130px, 1fr))",
                       gap: 10,
                       marginBottom: 14,
+=======
+                      gridTemplateColumns: "repeat(4, 1fr)",
+                      gap: 8,
+                      marginBottom: 12,
+>>>>>>> origin/Salih
                     }}
                   >
                     {steps.map((step, idx) => (
                       <div
                         key={idx}
                         style={{
+<<<<<<< HEAD
                           padding: "12px 8px",
                           borderRadius: 12,
                           textAlign: "center",
@@ -499,10 +777,19 @@ function UserPage({ onLogout, onSOS }) {
                           border: step.active ? "1px solid rgba(56, 189, 248, 0.5)" : "1px solid rgba(148, 163, 184, 0.2)",
                           opacity: step.active ? 1 : 0.65,
                           transition: "all 0.2s ease",
+=======
+                          padding: "10px 6px",
+                          borderRadius: 10,
+                          textAlign: "center",
+                          background: step.active ? "rgba(34,211,238,0.1)" : "rgba(15,23,42,0.5)",
+                          border: step.active ? "1px solid rgba(34,211,238,0.35)" : "1px solid rgba(148,163,184,0.1)",
+                          opacity: step.active ? 1 : 0.45,
+>>>>>>> origin/Salih
                         }}
                       >
                         <div
                           style={{
+<<<<<<< HEAD
                             width: 26,
                             height: 26,
                             borderRadius: "50%",
@@ -515,10 +802,24 @@ function UserPage({ onLogout, onSOS }) {
                             justifyContent: "center",
                             margin: "0 auto 8px",
                             boxShadow: step.active ? "0 0 12px rgba(56, 189, 248, 0.45)" : "none",
+=======
+                            width: 22,
+                            height: 22,
+                            borderRadius: "50%",
+                            background: step.active ? "var(--accent)" : "rgba(148,163,184,0.2)",
+                            color: step.active ? "#0a1628" : "var(--muted)",
+                            fontSize: 11,
+                            fontWeight: 700,
+                            display: "flex",
+                            alignItems: "center",
+                            justifyContent: "center",
+                            margin: "0 auto 6px",
+>>>>>>> origin/Salih
                           }}
                         >
                           {step.icon}
                         </div>
+<<<<<<< HEAD
                         <div style={{ fontSize: 12, fontWeight: 700, color: "#f8fafc", lineHeight: 1.2 }}>{step.label}</div>
                         {step.sub && (
                           <div style={{ fontSize: 11, color: step.active ? "#7dd3fc" : "#94a3b8", fontWeight: step.active ? 600 : 400, marginTop: 4 }}>
@@ -528,6 +829,21 @@ function UserPage({ onLogout, onSOS }) {
                       </div>
                     ))}
                   </div>
+=======
+                        <div style={{ fontSize: 11, fontWeight: 650, lineHeight: 1.2 }}>{step.label}</div>
+                        <div style={{ fontSize: 10, color: step.active ? "var(--accent)" : "var(--muted)", marginTop: 2 }}>
+                          {step.sub}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+
+                  {(sos.description || sos.title) && (
+                    <p className="muted" style={{ fontSize: 13, margin: 0, lineHeight: 1.45 }}>
+                      {sos.description || sos.title}
+                    </p>
+                  )}
+>>>>>>> origin/Salih
                 </div>
               );
             })}

@@ -30,6 +30,7 @@
   grid-template-columns: 1fr 1.6fr;
   gap: 20px;
   background: var(--card);
+<<<<<<< HEAD
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border: 1px solid var(--line);
@@ -37,12 +38,24 @@
   padding: 22px 24px;
   box-shadow: var(--shadow);
   transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+=======
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  box-shadow: var(--shadow);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+>>>>>>> origin/Salih
 }
 
 .weather-card:hover {
   box-shadow: var(--shadow-hover);
   border-color: var(--line-strong);
+<<<<<<< HEAD
   transform: translateY(-2px);
+=======
+>>>>>>> origin/Salih
 }
 
 .weather-main {
@@ -86,7 +99,11 @@
 }
 
 .status.safe {
+<<<<<<< HEAD
   background: var(--safe-bg);
+=======
+  background: var(--low-bg);
+>>>>>>> origin/Salih
   color: #6ee7b7;
   border: 1px solid rgba(52, 211, 153, 0.45);
 }
@@ -267,6 +284,7 @@
   color: var(--low);
 }
 
+<<<<<<< HEAD
 button.stat-btn {
   cursor: pointer;
   background: var(--card);
@@ -303,6 +321,8 @@ button.stat-btn.low.active {
   box-shadow: 0 0 14px rgba(234, 179, 8, 0.35);
 }
 
+=======
+>>>>>>> origin/Salih
 /* ========== Alert Cards ========== */
 .alert-grid {
   display: grid;
@@ -373,19 +393,33 @@ button.stat-btn.low.active {
 .risk.high {
   background: var(--high-bg);
   color: #fca5a5;
+<<<<<<< HEAD
   border: 1px solid rgba(239, 68, 68, 0.5);
+=======
+  border: 1px solid rgba(248, 113, 113, 0.45);
+>>>>>>> origin/Salih
 }
 
 .risk.medium {
   background: var(--medium-bg);
+<<<<<<< HEAD
   color: #fdba74;
   border: 1px solid rgba(249, 115, 22, 0.5);
+=======
+  color: #fcd34d;
+  border: 1px solid rgba(251, 191, 36, 0.45);
+>>>>>>> origin/Salih
 }
 
 .risk.low {
   background: var(--low-bg);
+<<<<<<< HEAD
   color: #fde047;
   border: 1px solid rgba(234, 179, 8, 0.5);
+=======
+  color: #6ee7b7;
+  border: 1px solid rgba(52, 211, 153, 0.45);
+>>>>>>> origin/Salih
 }
 
 /* ========== Footer ========== */
@@ -399,6 +433,7 @@ button.stat-btn.low.active {
   margin-top: 8px;
 }
 
+<<<<<<< HEAD
 
 /* ========== Dashboard polish (appended) ========== */
 .dashboard-layout {
@@ -454,3 +489,5 @@ tr:hover td {
   font-size: 0.75rem;
   font-weight: 600;
 }
+=======
+>>>>>>> origin/Salih
